@@ -10,7 +10,7 @@ from telegram.ext import (
     filters
 )
 
-TOKEN = "9061323670:AAHIEMZVNlCj-d63SU5Tc9LmLDVNC6A-sOU"
+TOKEN = 
 DATABASE = "videos.db"
 
 
